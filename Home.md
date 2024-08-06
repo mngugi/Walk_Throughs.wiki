@@ -176,4 +176,4 @@ print(f"GLIBC Versions: {', '.join(glibc_versions) if glibc_versions else 'Not f
 
 
 ```
-This script will search the provided data for the CTF flag, GCC version, and GLIBC versions and print them. You can expand this script to further analyze or process the data as needed.
+> This script will search the provided data for the CTF flag, GCC version, and GLIBC versions and print them. You can expand this script to further analyze or process the data as needed.
